@@ -46,7 +46,7 @@ function handleJson(meta) {
                 <p>
                 Mixture: <Audio controls src='assets/${exampleModel}/${track}/mix.wav'> </Audio>
                 GT Targets: <Audio controls src='assets/${exampleModel}/${track}/tg.wav'> </Audio>
-                GT Non-Targets: <Audio controls src='assets/${exampleModel}/${track}/nt.wav'> </Audio>
+                GT Non-Targets: <Audio controls src='assets/${exampleModel}/${track}/ntg.wav'> </Audio>
                 GT Ambience: <Audio controls src='assets/${exampleModel}/${track}/an.wav'> </Audio>
                 </p>
             `;

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TnTSE paper</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            max-width: 90%;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #222;
+            justify-content: center;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .title {
+            font-size: 2em;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .authors {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .affiliations {
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 1em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="title">Target and Non-Target Multichannel Sound Extraction with Dual-Path Modeling for Wearable Microphone Arrays</div>
+
+        <div class="authors">
+            Francesco Colotti*<sup>1</sup>, Sanjeel Parekh<sup>2</sup>, Daniel Wong<sup>2</sup>,  Archontis Politis<sup>1</sup>
+        </div>
+
+        <div class="affiliations">
+            <sup>1</sup>Audio Research Group, Tampere University, Finland<br>
+            <sup>2</sup>Meta Reality Labs
+        </div>
+
+        <div>
+            * Corresponding author [<i>firstname@lastname(dot)tuni(dot)fi</i>]
+        </div>
+    </div>
+    <p>
+        <b>This is the companion page for the paper with the same title, accepted at IWAENC 2026. The purpose of this is to show some example outputs from the system.</b>
+    </p>
+    <div>
+        <b>Original abstract:</b> Wearable devices can help deliver higher levels of interactivity and immersion in audio applications. 
+        We present an outline for a system to be paired with such devices that features a separator, 
+        a scene analyser and a spatial modification and rendering block, then focus on the separator. 
+        With the goal of greater realism and immersion in future applications, we modify the Target Sound Extraction (TSE) scheme to output, 
+        other than a mixture of target sounds, a mixture of non-target sounds belonging to classes present in the foreground in the scene and 
+        residual ambience. We extend two TSE architectures to the new task and show that the extensions achieve better separation results both in TSE, 
+        compared to the original architectures, and in the new task, compared to sequential and parallel TSE applications.
+    </div>
+    <p>
+        For simplicity consider a recording taken from a cafe in a street. Foreground sounds include e.g. speech, cutlery sounds, footsteps and car sounds; background ambience is that typical of a cafe.
+        <br>Considering for the sake of the example a speech ehnancement application, the target would be speech sounds and the non-targets all the foreground event classes not selected as targets (car, cutlery, footsteps).
+
+    </p>
+    <p>
+        We present a comparison between results of our Target-plus-non-Target Sound Extraction (TnTSE) system, and parallel and sequential applications of its TSE counterpart.
+        <br>Both alternatives use the same pre-trained TSE model that was the starting checkpoint for TnTSE fine-tuning. The parallel application extracts targets and non-targets independently; the sequential approach extracts targets, subtracts the estimate from the mixture, extracts non-targets from the new mixture, and subtracts both estimate from the original mixture to obtain the residual ambience estimate. 
+        This page includes examples for six tracks. For each of these, we include the original mixture, ground truth targets, non-targets and background ambience, and their estimates for each configuration. Ambience estimates are always obtained as residual (mix - (est_tgt + est_ntgt)).
+        <br>Targets are indicated in bold for each track.
+        <br>We report the SDR (SDRi) for each estimate. 
+    </p>
+    <div id="results"></div>
+    <script src="script.js"></script>
+    <!--
+    <h2>1</h2>
+    Mixture: &nbsp &nbsp <audio controls src="assets/par/5/mix.wav"></audio><br>
+    GT Targets: &nbsp &nbsp <audio controls src="assets/par/5/mix.wav"></audio><br>
+    GT Non-targets: &nbsp &nbsp <audio controls src="assets/par/5/mix.wav"></audio><br>
+    GT Ambience: &nbsp &nbsp <audio controls src="assets/par/5/mix.wav"></audio><br>
+    <table>
+        <thead>
+            <tr>
+                <th>Configuration</th>
+                <th>SDR<sub>tgt</sub> (SDRi<sub>tgt</sub>)</th>
+                <th>SDR<sub>nt</sub> (SDRi<sub>nt</sub>)</th>
+                <th>SDR<sub>am</sub> (SDRi<sub>am</sub>)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>TnTSE (proposed)</th>
+                <td>1,2 <audio controls src="assets/par/5/mix.wav"></audio></td>
+                <td>1,2 <audio controls src="assets/par/5/mix.wav"></audio></td>
+                <td>1,2 <audio controls src="assets/par/5/mix.wav"></audio></td>
+            </tr>
+            <tr>
+                <th>Parallel</th>
+                <td>2,2</td>
+                <td>2,3</td>
+                <td>2,4</td>
+            </tr>
+            <tr>
+                <th>Sequential</th>
+                <td>3,2</td>
+                <td>3,3</td>
+                <td>3,4</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>2</h2>
+    <h2>3</h2>
+    <h2>4</h2>
+    <h2>5</h2>
+    <h2>6</h2>
+    -->
+</body>
+</html>

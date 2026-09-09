@@ -1,0 +1,224 @@
+{
+    "tntse": {
+        "5": {
+            "tgt_sdr": 4.170938014984131,
+            "tgt_sdri": 3.2359328269958496,
+            "nontgt_sdr": 2.8589000701904297,
+            "nontgt_sdri": 4.597163200378418,
+            "an_sdr": 6.122381210327148,
+            "an_sdri": 19.30878448486328,
+            "N_tgts": 4,
+            "N_ntgts": 2,
+            "tgts": "burping_or_eructation,cello,cowbell,meow",
+            "ntgts": "double_bass,violin_or_fiddle"
+        },
+        "160": {
+            "tgt_sdr": 2.028669834136963,
+            "tgt_sdri": 3.7120072841644287,
+            "nontgt_sdr": 3.5202255249023438,
+            "nontgt_sdri": 2.55478572845459,
+            "an_sdr": 8.447880744934082,
+            "an_sdri": 22.192142486572266,
+            "N_tgts": 3,
+            "N_ntgts": 3,
+            "tgts": "keys_jangling,squeak,violin_or_fiddle",
+            "ntgts": "cowbell,drawer_open_or_close,trumpet"
+        },
+        "620": {
+            "tgt_sdr": 1.8746378421783447,
+            "tgt_sdri": 13.034568786621094,
+            "nontgt_sdr": 11.697032928466797,
+            "nontgt_sdri": 5.023843765258789,
+            "an_sdr": 11.119866371154785,
+            "an_sdri": 20.33336639404297,
+            "N_tgts": 1,
+            "N_ntgts": 4,
+            "tgts": "burping_or_eructation",
+            "ntgts": "chime,cowbell,microwave_oven,saxophone"
+        },
+        "1500": {
+            "tgt_sdr": 5.159255027770996,
+            "tgt_sdri": 18.155872344970703,
+            "nontgt_sdr": 17.50257682800293,
+            "nontgt_sdri": 4.820064544677734,
+            "an_sdr": 0.2926344871520996,
+            "an_sdri": 25.129253387451172,
+            "N_tgts": 1,
+            "N_ntgts": 4,
+            "tgts": "meow",
+            "ntgts": "applause,computer_keyboard,double_bass,trumpet"
+        },
+        "2359": {
+            "tgt_sdr": 1.4730398654937744,
+            "tgt_sdri": 9.154982566833496,
+            "nontgt_sdr": 8.981191635131836,
+            "nontgt_sdri": 1.5764703750610352,
+            "an_sdr": 1.6559333801269531,
+            "an_sdri": 22.327451705932617,
+            "N_tgts": 2,
+            "N_ntgts": 4,
+            "tgts": "finger_snapping,harmonica",
+            "ntgts": "bark,cough,tearing,violin_or_fiddle"
+        },
+        "7453": {
+            "tgt_sdr": 7.2146406173706055,
+            "tgt_sdri": 2.180565357208252,
+            "nontgt_sdr": 1.9792847633361816,
+            "nontgt_sdri": 7.306497573852539,
+            "an_sdr": 5.048284530639648,
+            "an_sdri": 24.164642333984375,
+            "N_tgts": 2,
+            "N_ntgts": 4,
+            "tgts": "double_bass,trumpet",
+            "ntgts": "applause,cowbell,fart,hi-hat"
+        }
+    },
+    "seq": {
+        "5": {
+            "tgt_sdr": 3.0953664779663086,
+            "tgt_sdri": 2.1603612899780273,
+            "nontgt_sdr": 0.8548303842544556,
+            "nontgt_sdri": 2.5930933952331543,
+            "an_sdr": 0.8755748271942139,
+            "an_sdri": 14.06197738647461,
+            "N_tgts": 4,
+            "N_ntgts": 2,
+            "tgts": "burping_or_eructation,cello,cowbell,meow",
+            "ntgts": "double_bass,violin_or_fiddle"
+        },
+        "160": {
+            "tgt_sdr": 2.561330795288086,
+            "tgt_sdri": 4.244668006896973,
+            "nontgt_sdr": 2.8599061965942383,
+            "nontgt_sdri": 1.8944664001464844,
+            "an_sdr": -2.271101236343384,
+            "an_sdri": 11.473159790039062,
+            "N_tgts": 3,
+            "N_ntgts": 3,
+            "tgts": "keys_jangling,squeak,violin_or_fiddle",
+            "ntgts": "cowbell,drawer_open_or_close,trumpet"
+        },
+        "620": {
+            "tgt_sdr": -0.0638020932674408,
+            "tgt_sdri": 11.096129417419434,
+            "nontgt_sdr": 7.987705230712891,
+            "nontgt_sdri": 1.3145160675048828,
+            "an_sdr": 3.820831537246704,
+            "an_sdri": 13.034331321716309,
+            "N_tgts": 1,
+            "N_ntgts": 4,
+            "tgts": "burping_or_eructation",
+            "ntgts": "chime,cowbell,microwave_oven,saxophone"
+        },
+        "1500": {
+            "tgt_sdr": 1.638019323348999,
+            "tgt_sdri": 14.634636878967285,
+            "nontgt_sdr": 13.330682754516602,
+            "nontgt_sdri": 0.6481704711914062,
+            "an_sdr": -4.107895851135254,
+            "an_sdri": 20.728721618652344,
+            "N_tgts": 1,
+            "N_ntgts": 4,
+            "tgts": "meow",
+            "ntgts": "applause,computer_keyboard,double_bass,trumpet"
+        },
+        "2359": {
+            "tgt_sdr": 1.0679231882095337,
+            "tgt_sdri": 8.749866485595703,
+            "nontgt_sdr": 7.439703464508057,
+            "nontgt_sdri": 0.03498220443725586,
+            "an_sdr": -5.153160572052002,
+            "an_sdri": 15.51835823059082,
+            "N_tgts": 2,
+            "N_ntgts": 4,
+            "tgts": "finger_snapping,harmonica",
+            "ntgts": "bark,cough,tearing,violin_or_fiddle"
+        },
+        "7453": {
+            "tgt_sdr": 5.251526355743408,
+            "tgt_sdri": 0.2174510955810547,
+            "nontgt_sdr": 1.9033496379852295,
+            "nontgt_sdri": 7.230562210083008,
+            "an_sdr": -5.4200358390808105,
+            "an_sdri": 13.696321487426758,
+            "N_tgts": 2,
+            "N_ntgts": 4,
+            "tgts": "double_bass,trumpet",
+            "ntgts": "applause,cowbell,fart,hi-hat"
+        }
+    },
+    "par": {
+        "5": {
+            "tgt_sdr": 3.0953664779663086,
+            "tgt_sdri": 2.1603612899780273,
+            "nontgt_sdr": 2.6970551013946533,
+            "nontgt_sdri": 4.4353179931640625,
+            "an_sdr": -2.432873010635376,
+            "an_sdri": 10.75352954864502,
+            "N_tgts": 4,
+            "N_ntgts": 2,
+            "tgts": "burping_or_eructation,cello,cowbell,meow",
+            "ntgts": "double_bass,violin_or_fiddle"
+        },
+        "160": {
+            "tgt_sdr": 2.561330795288086,
+            "tgt_sdri": 4.244668006896973,
+            "nontgt_sdr": 3.8848350048065186,
+            "nontgt_sdri": 2.9193952083587646,
+            "an_sdr": 1.1951730251312256,
+            "an_sdri": 14.939434051513672,
+            "N_tgts": 3,
+            "N_ntgts": 3,
+            "tgts": "keys_jangling,squeak,violin_or_fiddle",
+            "ntgts": "cowbell,drawer_open_or_close,trumpet"
+        },
+        "620": {
+            "tgt_sdr": -0.0638020932674408,
+            "tgt_sdri": 11.096129417419434,
+            "nontgt_sdr": 9.219225883483887,
+            "nontgt_sdri": 2.546036720275879,
+            "an_sdr": 4.59807014465332,
+            "an_sdri": 13.811570167541504,
+            "N_tgts": 1,
+            "N_ntgts": 4,
+            "tgts": "burping_or_eructation",
+            "ntgts": "chime,cowbell,microwave_oven,saxophone"
+        },
+        "1500": {
+            "tgt_sdr": 1.638019323348999,
+            "tgt_sdri": 14.634636878967285,
+            "nontgt_sdr": 14.021869659423828,
+            "nontgt_sdri": 1.3393573760986328,
+            "an_sdr": -3.9098308086395264,
+            "an_sdri": 20.926788330078125,
+            "N_tgts": 1,
+            "N_ntgts": 4,
+            "tgts": "meow",
+            "ntgts": "applause,computer_keyboard,double_bass,trumpet"
+        },
+        "2359": {
+            "tgt_sdr": 1.0679231882095337,
+            "tgt_sdri": 8.749866485595703,
+            "nontgt_sdr": 7.892051696777344,
+            "nontgt_sdri": 0.48733043670654297,
+            "an_sdr": -7.060859680175781,
+            "an_sdri": 13.610658645629883,
+            "N_tgts": 2,
+            "N_ntgts": 4,
+            "tgts": "finger_snapping,harmonica",
+            "ntgts": "bark,cough,tearing,violin_or_fiddle"
+        },
+        "7453": {
+            "tgt_sdr": 5.251526355743408,
+            "tgt_sdri": 0.2174510955810547,
+            "nontgt_sdr": -1.0042041540145874,
+            "nontgt_sdri": 4.3230085372924805,
+            "an_sdr": -2.5078630447387695,
+            "an_sdri": 16.60849380493164,
+            "N_tgts": 2,
+            "N_ntgts": 4,
+            "tgts": "double_bass,trumpet",
+            "ntgts": "applause,cowbell,fart,hi-hat"
+        }
+    }
+}
